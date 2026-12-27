@@ -188,10 +188,12 @@ player. The replacements work as follows:
   (`.github/workflows/ci.yml`).
 
 Pins: `ext/ffmpeg` is at FFmpeg `n8.1.3` (1041abd, shallow).
-`ext/openmiles` is at `miles6-fixes` (6b6aa38) of our fork: the `main`
+`ext/openmiles` is at `miles6-fixes` (4145226) of our fork: the `main`
 branch of upstream (0.15.0), two fixes for Shogo and Blood II, and a fix of
 a stack overflow at the start when a Miles plugin is in the directory, and
-the option to ignore such plugins (`-Dplugin-scan=false`). All the
+the option to ignore such plugins (`-Dplugin-scan=false`), and support for
+filter plugins, for NOLF (AvP2 has the engine functions for them, but no
+filter files, and its game does not use them). All the
 games of the family that use Miles use this branch. The fixes that AvP2
 needs (M-X5, M-X6, M-X7) are in the `main` branch of upstream.
 AvP2 1.0.9.6 and Primal Hunt have the same `mss32.dll` (Miles 6.0i) and
