@@ -342,8 +342,8 @@ BEGIN
     1                               "Aliens vs. Predator 2"
     2                               "AVP2.exe"
 #endif
-    3                               "The available display options on your system will now be enumerated.  This may take some time depending on what hardware is installed.\n\nIf nothing shows up in the display dialog, please verify that DirectX is installed properly on your system."
-    4                               "WARNING!  Tinkering with the advanced options can cause the game to run worse (or not at all) depending on your system configuration."
+    3                               "Les r\xE9solutions compatibles de votre ordinateur vont \xEAtre list\xE9es. Cela peut prendre quelques instants en fonction de votre mat\xE9riel.\n\nSi rien ne s'affiche dans la bo\xEEte de dialogue d'affichage, v\xE9rifiez que DirectX est correctement install\xE9 sur votre ordinateur."
+    4                               "ATTENTION !  Modifier les options avanc\xE9es peut r\xE9duire les performances du jeu (ou l'emp\xEAcher de fonctionner correctement), en fonction de la configuration de votre ordinateur."
 #ifdef PRIMAL_HUNT
     5                               "\\PrimalHunt.EXE"
     6                               "\\DATA\\AVP2X.REZ"
@@ -358,47 +358,47 @@ BEGIN
 #else
     9                               "AVP2SERV.EXE"
 #endif
-    10                              "English"
+    10                              "French"
 #ifdef PRIMAL_HUNT
-    11                              "Please remove the Aliens versus Predator 2: Primal Hunt Disc 2 from your drive and replace it with the Aliens versus Predator 2: Primal Hunt Disc 1."
-    12                              "Please insert the Aliens versus Predator 2: Primal Hunt Disc into your drive."
-    13                              "ERROR - Unable to launch the setup program.  Please make sure that your Aliens versus Predator 2: Primal Hunt CD is in the drive and try again."
+    11                              "Retirez le CD 2 de Aliens vs. Predator 2 de votre lecteur et placez-y le CD 1 de Aliens vs. Predator 2."
+    12                              "Placez le CD 1 de Aliens vs. Predator 2 dans votre lecteur."
+    13                              "ERREUR - Impossible de lancer le programme d'installation. Assurez-vous que le CD de AVP2 est ins\xE9r\xE9 dans le lecteur et recommencez."
 #else
-    11                              "Please remove the Aliens vs. Predator 2 Disc 2 from your drive and replace it with the Aliens vs. Predator Disc 1."
-    12                              "Please insert the Aliens vs. Predator 2 Disc 1 into your drive."
-    13                              "ERROR - Unable to launch the setup program.  Please make sure that your AVP2 CD is in the drive and try again."
+    11                              "Retirez le CD 2 de Aliens vs. Predator 2 de votre lecteur et placez-y le CD 1 de Aliens vs. Predator 2."
+    12                              "Placez le CD 1 de Aliens vs. Predator 2 dans votre lecteur."
+    13                              "ERREUR - Impossible de lancer le programme d'installation. Assurez-vous que le CD de AVP2 est ins\xE9r\xE9 dans le lecteur et recommencez."
 #endif
-    14                              "No renderers were found.  This problem is usually due to DirectX not being properly installed.  Please verify that DirectX is installed and try again.."
-    15                              "This will disable all sound effects.  Use this for troubleshooting only."
+    14                              "Aucune carte graphique d\xE9tect\xE9e. Ce probl\xE8me est g\xE9n\xE9ralement li\xE9 \xE0 une mauvaise installation de DirectX. V\xE9rifiez que DirectX est install\xE9 et recommencez."
+    15                              "D\xE9sactive les effets sonores. N'utilisez qu'en cas de probl\xE8me."
 END
 
 STRINGTABLE DISCARDABLE
 BEGIN
-    16                              "This will disable the use of DirectMusic. Some sound cards may have incompatibilities with DirectMusic.  Use this for troubleshooting only."
-    17                              "This will disable the logo movies at the start of the game."
-    18                              "This will disable all atmospheric (not clipping plane) fog. There should be no performance increase or decrease. However, this might possibly be useful on cards that ""almost"" support table fog."
-    19                              "This will disable all joysticks and gamepads.  Use this if your particular joystick is causing problems when the game starts."
-    20                              "This will disable a feature on some video cards that can improve performance, but uses more of the card's video memory as a result.  Most AGP video cards benefit from this feature being enabled.  However, this may cause lock-ups on a few PCI video cards."
-    21                              "This will disable the use of a hardware cursor. Some older cards do not support the hardware cursor."
-    22                              "This will disable the use of an animated loading screen. Use this for troubleshooting."
-    23                              "This restores all configuration settings to the original defaults. This includes resetting the key configuration, detail level and sound options. This is useful if you've changed settings, and you just want things back the way they were. "
-    24                              "This is for advanced users only. The command line is used for setting console variables at startup."
+    16                              "D\xE9sactive l'utilisation de DirectMusic. Certaines cartes son sont incompatibles avec DirectMusic. N'utilisez qu'en cas de probl\xE8me."
+    17                              "D\xE9sactive l'affichage des s\xE9quences d'introduction au lancement du jeu."
+    18                              "D\xE9sactive le brouillard atmosph\xE9rique (pas le plan de clipping). Vous ne devriez pas remarquer de modification des performances. Toutefois, cela peut r\xE9gler certains probl\xE8mes avec des cartes qui g\xE8re \"presque\" les tables de brouillard."
+    19                              "D\xE9sactive les joysticks et gamepads. Utilisez cette option si votre manette cr\xE9e des probl\xE8mes au lancement du jeu."
+    20                              "D\xE9sactive une fonction de certaines cartes graphiques qui permet d'am\xE9liorer les performances mais utilise la m\xE9moire de la carte graphique. La plupart des cartes graphiques AGP b\xE9n\xE9ficient de cette fonction. Toutefois, cela peut poser des probl\xE8mes avec certaines cartes PCI."
+    21                              "D\xE9sactive l'utilisation du curseur mat\xE9riel. Certaines cartes graphiques anciennes ne sont pas compatibles avec cette fonction."
+    22                              "D\xE9sactive l'utilisation d'un \xE9cran de chargement anim\xE9. Utilisez en cas de probl\xE8me."
+    23                              "R\xE9tablit tous les param\xE8tres de configuration par d\xE9faut. Cela concerne \xE9galement les configurations des contr\xF4les, du niveau de d\xE9tail et des options audio. Cela peut \xEAtre utile lorsque vous avez modifi\xE9 diff\xE9rents param\xE8tres et que vous voulez revenir \xE0 la configuration par d\xE9faut. "
+    24                              "Option r\xE9serv\xE9e aux utilisateurs avanc\xE9s. La ligne de commande est utilis\xE9e pour d\xE9finir des variables de console au lancement du jeu."
 #ifdef PRIMAL_HUNT
-    25                              "ERROR - Unable to find the AVP2X.rez file.  Please make sure that Aliens versus Predator 2: Primal Hunt is installed properly and that your Aliens versus Predator 2: Primal Hunt disc is in the CD drive."
-    26                              "ERROR - Could not launch LITHTECH.EXE.  Please make sure that Aliens versus Predator 2: Primal Hunt is installed properly."
-    27                              "In order to get the best gameplay experience from Aliens versus Predator 2: Primal Hunt, please select the initial performance setting you would like the game to use.  You can change this setting later using the in-game menus."
+    25                              "ERREUR - Impossible de trouver le fichier AVP2.rez. V\xE9rifiez que AVP2 est correctement install\xE9 et que le CD 1 de AVP2 est dans votre lecteur."
+    26                              "ERREUR - Impossible de lancer LITHTECH.EXE. Assurez-vous que AVP2 est correctement install\xE9."
+    27                              "Pour profiter pleinement de AVP2 Primal Hunt, choisissez le niveau de performances que vous souhaitez obtenir. Vous pouvez modifier ce param\xE8tre ult\xE9rieurement dans les menus de AVP2."
 #else
-    25                              "ERROR - Unable to find the AVP2.rez file.  Please make sure that AVP2 is installed properly and that your AVP2 disc 1 CD is in the drive."
-    26                              "ERROR - Could not launch LITHTECH.EXE.  Please make sure that AVP2 is installed properly."
-    27                              "In order to get the best gameplay experience from AVP2, please select the initial performance setting you would like the game to use.  You can change this setting later using AVP2's in-game menus."
+    25                              "ERREUR - Impossible de trouver le fichier AVP2.rez. V\xE9rifiez que AVP2 est correctement install\xE9 et que le CD 1 de AVP2 est dans votre lecteur."
+    26                              "ERREUR - Impossible de lancer LITHTECH.EXE. Assurez-vous que AVP2 est correctement install\xE9."
+    27                              "Pour profiter pleinement de AVP2, choisissez le niveau de performances que vous souhaitez obtenir. Vous pouvez modifier ce param\xE8tre ult\xE9rieurement dans les menus de AVP2."
 #endif
-    28                              "Low detail will provide the best game performance at the sacrifice of visual quality.  The Recommended System Specs:  P3 450, 128 MB RAM, 16 MB Direct 3D Video Card, 16-bit sound card."
-    29                              "Medium detail will provide a good trade-off between game performance and visual quality.  The Recommended System Specs:  P3 700, 128 MB RAM, 32 MB Direct 3D Video Card, 16-bit sound card."
-    30                              "High detail will provide high visual quality, but game performance may suffer on slower systems.  The Recommended System Specs:  P3 700, 256 MB RAM, 32 MB Direct 3D Video Card, 16-bit sound card."
+    28                              "En choisissant des d\xE9tails faibles, vous privil\xE9giez les performances au d\xE9triment de la qualit\xE9 visuelle. La configuration recommand\xE9e est : P3 450, 128 Mo de RAM, carte graphique Direct 3D 16 Mo, carte son 16 bits."
+    29                              "En choisissant d\xE9tails moyens, vous privil\xE9giez un compromis entre performances et qualit\xE9 visuelle. La configuration recommand\xE9e est : P3 700, 128 Mo de RAM, carte graphique Direct 3D 32 Mo, carte son 16 bits."
+    30                              "En choisissant d\xE9tails \xE9lev\xE9s, vous privil\xE9giez la qualit\xE9 visuelle au d\xE9triment des performances, qui peuvent \xEAtre faibles sur les machines les moins puissantes. La configuration recommand\xE9e est : P3 700, 256 Mo de RAM, carte graphique Direct 3D 32 Mo, carte son 16 bits."
 #ifdef PRIMAL_HUNT
-    31                              "ERROR - Unable to launch the stand-alone server.  Please verify that Aliens versus Predator 2: Primal Hunt is properly installed on your machine and try again."
+    31                              "ERREUR - Impossible de lancer un serveur d\xE9di\xE9. V\xE9rifiez que AVP2 Primal Hunt est correctement install\xE9 et recommencez."
 #else
-    31                              "ERROR - Unable to launch the stand-alone server.  Please verify that AVP2 is properly installed on your machine and try again."
+    31                              "ERREUR - Impossible de lancer un serveur d\xE9di\xE9. V\xE9rifiez que AVP2 est correctement install\xE9 et recommencez."
 #endif
 END
 
@@ -406,12 +406,12 @@ STRINGTABLE DISCARDABLE
 BEGIN
     32                              "1.0"
 #ifdef PRIMAL_HUNT
-    33                              "ERROR - Unable to uninstall the game. If Aliens versus Predator 2: Primal Hunt is still installed, try using add/remove programs. To reinstall the game, run the Setup.exe program from the AVP2 Expansion Disc."
-    34                              "Alien versus Predator 2 must be installed for the Aliens versus Predator 2: Primal Hunt to work correctly!  If you uninstalled Alien versus Predator 2, you must reinstall it before you can run Primal Hunt."
-    35                              "Alien versus Predator 2 Not Found!"
+    33                              "ERREUR - Impossible de d\xE9sinstaller le jeu. Si AVP2 Primal Hunt est toujours install\xE9, essayez d'utiliser la fonction ajout/suppression de programmes. Pour r\xE9installer le jeu, lancez Setup.exe qui se trouve sur le CD d'AVP2 Primal Hunt."
+    34                              "Aliens versus Predator 2 doit \xEAtre install\xE9 pour que Aliens versus Predator 2: Primal Hunt travaille correctement! Si vous uninstalled Aliens versus Predator 2, vous devez le r\xE9installer avant que vous puissiez courir Primal Hunt."
+    35                              "Aliens versus Predator 2 non trouv\xE9!"
     36                              "Aliens vs. Predator 2"
 #else
-    33                              "ERROR - Unable to uninstall the game. If AVP2 is still installed, try using add/remove programs. To reinstall the game, run the Setup.exe program from the AVP2 Disc 1."
+    33                              "ERREUR - Impossible de d\xE9sinstaller le jeu. Si AVP2 est toujours install\xE9, essayez d'utiliser la fonction ajout/suppression de programmes. Pour r\xE9installer le jeu, lancez Setup.exe qui se trouve sur le CD 1 de AVP2."
 #endif
 END
 
