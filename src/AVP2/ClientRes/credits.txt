@@ -1,189 +1,482 @@
-Aliens versus Predator 2: Primal Hunt
-
+Fox Interactive présente :
+Aliens vs. Predator 2
+ 
 Développé par
-Third Law Interactive
+Monolith Productions Inc.
 >TIME:5.0
 >BIG
 ##
-
 Aliens vs. Predator 2
-powered par LithTech
+powered by LithTech
 >TIME:3.0
 >BIG
 ##
-
-Fox Interactive:
+ 
+>TIME:2.0
+##
+Fox Interactive :
 >TIME:2.0
 >BIG
 ##
-David Stalker, Producteur
-Paul Pawlicki, Producteur associé
-Michael Heilemann, Directeur des technologies 
-Kristian Davila, Responsable localisation
-Igor Krinitskiy, Adjoint au responsable Assurance Qualité 
-Glenn Dphrepaulezz, Responsable des tests
->TIME:5.0
-## 
+Dave Stalker, producteur
+Paul Pawlicki, producteur associé
+>TIME:2.5
+##
+Service Assurance Qualité Fox :
+ 
+Chef de projet :
+Glenn Dphrepaulezz
+ 
 Testeurs :
-Ken Anderson
-David Farkas
-Joseph Lamas
-Cris Lee
-Aaron Minjares
-Arabian Nazel
-Billy Pamier
-David Taylor
->TIME:3.0
-## 
-Remerciements :
+Ken Anderson - Geoff Bent
+Terrance Brant - Joe Castellano
+Francis Choi - Kristian Davila
+Matt Dell - David Farkas
+Anant Jiemjitpolchai - Igor Krinitskiy
+Javier Lagos - Joseph Lamas
+Cris Lee - Kerry Marshall
+Aaron Minjares - Billy Pamier
+Jen Redding - Gabe Slater
+Jeff Speirer - David Taylor
+Luke Thai - Jason Weitzner
+Chris Wilson - Hal Zabie
+>TIME:8.0
+##
+ 
+>TIME:2.0
+##
+Monolith Productions
+Equipe de développement principale :
 >TIME:3.0
 >BIG
 ##
-Steven Bersch
-Lindsey Fischer
-Tom Gastall
-Ivo Gerscovich
-Michael Heilemann
->TIME:3.0
-##
-Luke Letizia
-Blake McCallister
-Dan MacKechnie
-Kimberlee MacMullan
-Chris Miller
-Megan O'Brien
->TIME:3.0
-##
-Michael Pole
-Jamie Samson
-Kristin Sutter
-Mark Vu
->TIME:3.0
-##
-Ben "Sadogoat" Bradbury 
-Christoffer "Eldritch" Lundberg
->TIME:3.0
-##
-Merci aux équipes de tournage et aux scénaristes qui ont créé et contribué à la légende.
-Un merci très particulier à tous les collaborateurs de Monolith.
+James Ackley, responsable conception sonore
+Rhett Baldwin, conception des niveaux
+Brice Broaddus, infographiste 3D
+Mark Brown, conception des niveaux
+Ben Chamberlain, responsable assurance qualité
 >TIME:5.0
+##
+Nathan Cheever, conception des niveaux
+Ben Coleman, conception des niveaux
+Courtney Evans, conception des niveaux
+Andy Grant, infographiste 3D
+Nathan Grigg, conception musicale
+>TIME:5.0
+##
+Ben Harrison, infographiste monde
+Nathan Hendrickson, responsable conception des niveaux
+Chris Hewett, directeur du développement
+Peter Higley, programmeur
+Craig Hubbard, directeur créatif
+>TIME:5.0
+##
+Andy Kaplan, programmeur
+Kevin Kilstrom, responsable infographie 2D/3D 
+Eric Kohler, directeur artistique
+Andy Mattingly, responsable programmation
+Dan Miller, conception des niveaux
+>TIME:5.0
+##
+Brian Pamintuan, conception sonore
+Brad Pendleton, programmeur
+Mark Spadoni, programmeur
+Dan Thibadeau, conception des niveaux
+Cassano Thruston, conception sonore
+>TIME:5.0
+##
+Bill Vandervoort, conception des niveaux
+Brian Waite, animation 3D
+William Westwater, conception du jeu / producteur
+Simon Wong, motion capture
+>TIME:4.0
+##
+ 
+>TIME:2.0
+##
+Monolith Productions
+Développement complémentaire :
+>TIME:3.0
+>BIG
+##
+Bryan Bouwman, programmeur LithTech 
+Kevin Deadrick, conception des niveaux
+Bill Dewey, programmeur Sierra
+Mike Dussault, programmeur moteur
+>TIME:4.0
+##
+Jim Edwards, programmeur
+Israel Evans, effets spéciaux 
+Crista Forest, conception des niveaux
+Jay Fuller, conception des niveaux
+Kevin Francis, programmeur moteur
+>TIME:5.0
+##
+Terry Franguiadakis, programmeur LithTech
+Jim Geldmacher, programmeur interface
+Bob Givnin, assurance qualité
+Miguel Gomez, programmeur LithTech
+Jonathan Gramlich, assurance qualité
+>TIME:5.0
+##
+Geoff Kaimmer, infographiste monde
+Seiko Kobayashi, infographiste 3D
+Kevin Lambert, programmeur application de lancement
+Brian Long, programmeur
+John O'Rorke, programmeur LithTech
+>TIME:5.0
+##
+Curtis Salsman, infographiste 2D/3D
+Matt Scott, programmeur LithTech
+Jonathan Stein, chef de produit
+Kevin Stephens, directeur technique 
+Ewen Vowels, programmeur LithTech
+>TIME:5.0
+##
+ 
+>TIME:2.0
+##
+Nous tenons à remercier les 
+membres de Monolith :
+>TIME:3.0
+>BIG
+##
+Andrea Barringer
+Wayne Burns
+Patti Kail
+Gary Kussman
+Spencer Maiers
+Kristin McLellan
+Jim Totaro
+Jim Wallingford
+Sandra Watanabe
+Kiyotaka Yaguchi
+>TIME:10.0
+##
+Autres remerciements :
+>TIME:3.0
+>BIG
+##
+Lonnie "Glock" Wilson
+Christoffer "Eldritch" Lundberg
+Ben "Sadogoat" Bradbury
+>TIME:5.0
+##
+Monolith souhaite également adresser ses
+remerciements aux familles et à tous ceux
+qui nous ont soutenu durant le développement
+de ce jeu. Sans leur soutien, ce jeu n'aurait
+jamais existé.
+>TIME:10.0
 ##
 
-Third Law Interactive :
->TIME:3.0
+>TIME:2.0
+##
+Sierra / Vivendi
+Localisation :
+Chef de produit - Barry Kehoe
+Responsable technique - Anthony Fitzgerald
+Intégration - Mick Lavin
+Graphismes - Bill Sweeney
+AQ - Francis Courchinoux
+AQ - Bartolomeo DiBenedetto
+ 
+>TIME:5.0
+##
+Acteurs voix et motion capture (US) :
 >BIG
 ##
-Jonathan Wright, Conception / Responsable technique
-Mike Maynard, Programmeur / Biz
-David Namaksy, Conception des niveaux / Producteur
-Mark Morgan, Infographiste 2D/3D
->TIME:5.0
-##
-Ronn Harbin, Animateur 3D
-Matt Hooper, Concepteur de niveaux
-Steve Rescoe, Concepteur de niveaux / Infographiste 2D/3D
-Larry Herring, Concepteur de niveaux 
->TIME:5.0
-##
-Dave Cash, Infographiste 2D
-Anthony D'Antonio, Concepteur de niveaux 
-Will Loconto, Conception sonore / musique
->TIME:5.0
-##
-Développement complétementaire :
-Brian Waite, Animation 3D
->TIME:3.0
-##
-Remerciements :
->TIME:3.0
->BIG
-##
-Monolith Productions, pour tout ce qui a été fait dans le jeu original.
-Nos familles et amis, sans qui rien n'aurait été possible. 
->TIME:5.0
-##
-Voix US :
->TIME:3.0
->BIG
-##
-Aliens versus Predator 2
------
-John Armstrong - Duke, Blackwell, Dimitri et divers 
+John Armstrong - Duke, Blackwell, Dimitri et divers
 Jock Blaney - McCain et divers
 Andromeda Dunker - Dunya et divers
-Kit Harris - Divers
-Turner Heidi - Divers
+Kit Harris - divers
+Turner Heidi - divers
 Todd Licea - Harrison et divers
 Gary Schwartz - Eisenberg et divers
 David Scully - Jones, Ivan et divers
 Jeff Steitzer - Rykov et divers
 Jen Taylor - Tomiko et divers
->TIME:6.0
-##
-Aliens versus Predator 2: Primal Hunt
------
-Candace Evans - Dunya et divers 
-Sean Hennigan - Divers
-Gary Shwartz - Eisenberg et divers
-Jeff Steitzer - Rykov et divers
->TIME:3.0
-##
-Sierra / Vivendi :
->TIME:3.0
->BIG
-##
-Marketing & RP :
-Koren Buckner
-Sarita Churchill
-Simon Etchells
-Nicholas Longano
-Laurel Moen
-Rozita Tolouey
->TIME:5.0
-##
-Certification produit :
-Richard Benavides
-Ben Chan
-Randy Linch
-Chris Rooker
-Cyra Talton
-Brandon Valdez 
->TIME:5.0
-##
-Services créatifs :
-Kathy Carter
-Jessica Drossin
-Mary Moffitt
-Kyle Craig
-Blue Spark Studios
->TIME:5.0
 
-Utilise Miles Sound System
-Copyright (c) 1991-2001 RAD Game Tools, Inc.
-Lecture MPEG Layer-3 grâce au Miles Sound System
-de RAD Game Tools, Inc. MPEG-3 audio compression
-sous licence de Fraunhofer IIS et THOMPSON Multimedia.
-Instruments échantillonnés par Sonic Implants : www.sonicimplants.com
-GameSpy Arcade (c) 1994-2001 GameSpy Industries, Ltd. Le logo GameSpy et 
-"GameSpy" sont des marques déposées de GameSpy Industries, Ltd.
-
+Andrew Hefferman - Motion Capture
+Jamil Giovanni Mullen - Motion Capture
 >TIME:10.0
 ##
-(c) 2001-2002 Twentieth Century Fox Film Corporation. Tous droits réservés.
+
+ >TIME:3.0
+##
+Composition musicale complémentaire :
+>BIG 
+Rich Ragsdale, compositeur
+ 
+>TIME:2.0
+##
+Utilise Miles Sound System
+Copyright (c) 1991-2001 RAD Game Tools, Inc.
+Utilise Binks Video Technology
+Copyright (c) 1994-2001 RAD Game Tools, Inc.
+MPEG Layer-3 intégré avec Miles Sound System
+de RAD Game Tools, Inc. Compression MPEG-3 audio
+sous licence de Fraunhofer IIS et de THOMPSON Multimédia.
+Echantillons sonores d'instruments de Sonic Implants : www.sonicimplants.com
+>TIME:10.0
+##
+(c) 2001 Twentieth Century Fox Film Corporation. Tous droits réservés.
 LithTech (TM) Game Engine (c) 1998-1999 Monolith Productions, Inc. 
 Tous droits réservés. 
 Fox, Fox Interactive, Aliens vs. Predator 2 et 
 les logos associés sont des marques déposées de 
 Twentieth Century Fox Film Corporation. 
-LithTech est une marque déposée de Lithtech, Inc. 
+LithTech est une marque déposée de LithTech, Inc. 
 Windows est une marque déposée de Microsoft 
-Corporation aux USA et/ou d'autres pays. 
-L'icône de tranche d'âge conseillée est une 
-marque déposée de la Interactive 
-Digital Software Association.
+Corporation aux Etats-Unis et/ou dans d'autres pays. 
+L'icône de classement est une marque déposée de 
+Interactive Digital Software Association.
 >TIME:10.0
 ##
+ 
 >TIME:15.0
 ##
 >END
 ##
+
+Fox Interactive présente :
+Aliens vs. Predator 2
+ 
+Développé par
+Monolith Productions Inc.
+>TIME:5.0
+>BIG
+##
+Aliens vs. Predator 2
+powered by LithTech
+>TIME:3.0
+>BIG
+##
+ 
+>TIME:2.0
+##
+Fox Interactive :
+>TIME:2.0
+>BIG
+##
+Dave Stalker, producteur
+Paul Pawlicki, producteur associé
+>TIME:2.5
+##
+Service Assurance Qualité Fox :
+ 
+Chef de projet :
+Glenn Dphrepaulezz
+ 
+Testeurs :
+Ken Anderson - Geoff Bent
+Terrance Brant - Joe Castellano
+Francis Choi - Kristian Davila
+Matt Dell - David Farkas
+Anant Jiemjitpolchai - Igor Krinitskiy
+Javier Lagos - Joseph Lamas
+Cris Lee - Kerry Marshall
+Aaron Minjares - Billy Pamier
+Jen Redding - Gabe Slater
+Jeff Speirer - David Taylor
+Luke Thai - Jason Weitzner
+Chris Wilson - Hal Zabie
+>TIME:8.0
+##
+ 
+>TIME:2.0
+##
+Monolith Productions
+Equipe de développement principale :
+>TIME:3.0
+>BIG
+##
+James Ackley, responsable conception sonore
+Rhett Baldwin, conception des niveaux
+Brice Broaddus, infographiste 3D
+Mark Brown, conception des niveaux
+Ben Chamberlain, responsable assurance qualité
+>TIME:5.0
+##
+Nathan Cheever, conception des niveaux
+Ben Coleman, conception des niveaux
+Courtney Evans, conception des niveaux
+Andy Grant, infographiste 3D
+Nathan Grigg, conception musicale
+>TIME:5.0
+##
+Ben Harrison, infographiste monde
+Nathan Hendrickson, responsable conception des niveaux
+Chris Hewett, directeur du développement
+Peter Higley, programmeur
+Craig Hubbard, directeur créatif
+>TIME:5.0
+##
+Andy Kaplan, programmeur
+Kevin Kilstrom, responsable infographie 2D/3D 
+Eric Kohler, directeur artistique
+Andy Mattingly, responsable programmation
+Dan Miller, conception des niveaux
+>TIME:5.0
+##
+Brian Pamintuan, conception sonore
+Brad Pendleton, programmeur
+Mark Spadoni, programmeur
+Dan Thibadeau, conception des niveaux
+Cassano Thruston, conception sonore
+>TIME:5.0
+##
+Bill Vandervoort, conception des niveaux
+Brian Waite, animation 3D
+William Westwater, conception du jeu / producteur
+Simon Wong, motion capture
+>TIME:4.0
+##
+ 
+>TIME:2.0
+##
+Monolith Productions
+Développement complémentaire :
+>TIME:3.0
+>BIG
+##
+Bryan Bouwman, programmeur LithTech 
+Kevin Deadrick, conception des niveaux
+Bill Dewey, programmeur Sierra
+Mike Dussault, programmeur moteur
+>TIME:4.0
+##
+Jim Edwards, programmeur
+Israel Evans, effets spéciaux 
+Crista Forest, conception des niveaux
+Jay Fuller, conception des niveaux
+Kevin Francis, programmeur moteur
+>TIME:5.0
+##
+Terry Franguiadakis, programmeur LithTech
+Jim Geldmacher, programmeur interface
+Bob Givnin, assurance qualité
+Miguel Gomez, programmeur LithTech
+Jonathan Gramlich, assurance qualité
+>TIME:5.0
+##
+Geoff Kaimmer, infographiste monde
+Seiko Kobayashi, infographiste 3D
+Kevin Lambert, programmeur application de lancement
+Brian Long, programmeur
+John O'Rorke, programmeur LithTech
+>TIME:5.0
+##
+Curtis Salsman, infographiste 2D/3D
+Matt Scott, programmeur LithTech
+Jonathan Stein, chef de produit
+Kevin Stephens, directeur technique 
+Ewen Vowels, programmeur LithTech
+>TIME:5.0
+##
+ 
+>TIME:2.0
+##
+Nous tenons à remercier les 
+membres de Monolith :
+>TIME:3.0
+>BIG
+##
+Andrea Barringer
+Wayne Burns
+Patti Kail
+Gary Kussman
+Spencer Maiers
+Kristin McLellan
+Jim Totaro
+Jim Wallingford
+Sandra Watanabe
+Kiyotaka Yaguchi
+>TIME:10.0
+##
+Autres remerciements :
+>TIME:3.0
+>BIG
+##
+Lonnie "Glock" Wilson
+Christoffer "Eldritch" Lundberg
+Ben "Sadogoat" Bradbury
+>TIME:5.0
+##
+Monolith souhaite également adresser ses
+remerciements aux familles et à tous ceux
+qui nous ont soutenu durant le développement
+de ce jeu. Sans leur soutien, ce jeu n'aurait
+jamais existé.
+>TIME:10.0
+##
+
+>TIME:2.0
+##
+Sierra / Vivendi
+Localisation :
+Chef de produit - Barry Kehoe
+Responsable technique - Anthony Fitzgerald
+Intégration - Mick Lavin
+Graphismes - Bill Sweeney
+AQ - Francis Courchinoux
+AQ - Bartolomeo DiBenedetto
+ 
+>TIME:5.0
+##
+Acteurs voix et motion capture (US) :
+>BIG
+##
+John Armstrong - Duke, Blackwell, Dimitri et divers
+Jock Blaney - McCain et divers
+Andromeda Dunker - Dunya et divers
+Kit Harris - divers
+Turner Heidi - divers
+Todd Licea - Harrison et divers
+Gary Schwartz - Eisenberg et divers
+David Scully - Jones, Ivan et divers
+Jeff Steitzer - Rykov et divers
+Jen Taylor - Tomiko et divers
+
+Andrew Hefferman - Motion Capture
+Jamil Giovanni Mullen - Motion Capture
+>TIME:10.0
+##
+
+ >TIME:3.0
+##
+Composition musicale complémentaire :
+>BIG 
+Rich Ragsdale, compositeur
+ 
+>TIME:2.0
+##
+Utilise Miles Sound System
+Copyright (c) 1991-2001 RAD Game Tools, Inc.
+Utilise Binks Video Technology
+Copyright (c) 1994-2001 RAD Game Tools, Inc.
+MPEG Layer-3 intégré avec Miles Sound System
+de RAD Game Tools, Inc. Compression MPEG-3 audio
+sous licence de Fraunhofer IIS et de THOMPSON Multimédia.
+Echantillons sonores d'instruments de Sonic Implants : www.sonicimplants.com
+>TIME:10.0
+##
+(c) 2001 Twentieth Century Fox Film Corporation. Tous droits réservés.
+LithTech (TM) Game Engine (c) 1998-1999 Monolith Productions, Inc. 
+Tous droits réservés. 
+Fox, Fox Interactive, Aliens vs. Predator 2 et 
+les logos associés sont des marques déposées de 
+Twentieth Century Fox Film Corporation. 
+LithTech est une marque déposée de LithTech, Inc. 
+Windows est une marque déposée de Microsoft 
+Corporation aux Etats-Unis et/ou dans d'autres pays. 
+L'icône de classement est une marque déposée de 
+Interactive Digital Software Association.
+>TIME:10.0
+##
+ 
+>TIME:15.0
+##
+>END
+##
+
