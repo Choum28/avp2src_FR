@@ -1,13 +1,13 @@
 Aliens versus Predator 2: Primal Hunt
 
-Developed by
+Développé par
 Third Law Interactive
 >TIME:5.0
 >BIG
 ##
 
 Aliens vs. Predator 2
-is powered by LithTech
+powered par LithTech
 >TIME:3.0
 >BIG
 ##
@@ -16,20 +16,18 @@ Fox Interactive:
 >TIME:2.0
 >BIG
 ##
-David Stalker, Producer
-Paul Pawlicki, Associate Producer
-Michael Heilemann, Director of Technology
-Kristian Davila, Localization Manager
-Igor Krinitskiy, Assistant Quality Assurance Manager
-Glenn Dphrepaulezz, Lead Tester
+David Stalker, Producteur
+Paul Pawlicki, Producteur associé
+Michael Heilemann, Directeur des technologies 
+Kristian Davila, Responsable localisation
+Igor Krinitskiy, Adjoint au responsable Assurance Qualité 
+Glenn Dphrepaulezz, Responsable des tests
 >TIME:5.0
 ## 
-Testers:
-Ken Anderson 
-Francis Choi 
+Testeurs :
+Ken Anderson
 David Farkas
-Mike Graham 
-Joseph Lamas 
+Joseph Lamas
 Cris Lee
 Aaron Minjares
 Arabian Nazel
@@ -37,7 +35,7 @@ Billy Pamier
 David Taylor
 >TIME:3.0
 ## 
-Special Thanks:
+Remerciements :
 >TIME:3.0
 >BIG
 ##
@@ -66,78 +64,75 @@ Ben "Sadogoat" Bradbury
 Christoffer "Eldritch" Lundberg
 >TIME:3.0
 ##
-Thanks to all the filmmakers and storytellers 
-who created, and contributed to, the legend.
-A very special thanks to all the hardy souls at Monolith.
+Merci aux équipes de tournage et aux scénaristes qui ont créé et contribué à la légende.
+Un merci très particulier à tous les collaborateurs de Monolith.
 >TIME:5.0
 ##
 
-Third Law Interactive:
+Third Law Interactive :
 >TIME:3.0
 >BIG
 ##
-Jonathan Wright, Game Design / Technical Lead
-Mike Maynard, Programmer / Biz
-David Namaksy, Level Designer / Producer
-Mark Morgan, 2D / 3D Artist
+Jonathan Wright, Conception / Responsable technique
+Mike Maynard, Programmeur / Biz
+David Namaksy, Conception des niveaux / Producteur
+Mark Morgan, Infographiste 2D/3D
 >TIME:5.0
 ##
-Ronn Harbin, 3D Animator
-Matt Hooper, Level Designer
-Steve Rescoe, Level Designer / 2D/3D Artist
-Larry Herring, Level Designer
+Ronn Harbin, Animateur 3D
+Matt Hooper, Concepteur de niveaux
+Steve Rescoe, Concepteur de niveaux / Infographiste 2D/3D
+Larry Herring, Concepteur de niveaux 
 >TIME:5.0
 ##
-Dave Cash, 2D Artist
-Anthony D'Antonio, Level Designer
-Will Loconto, Sound Designer / Original Music
+Dave Cash, Infographiste 2D
+Anthony D'Antonio, Concepteur de niveaux 
+Will Loconto, Conception sonore / musique
 >TIME:5.0
 ##
-Additional Development:
-Brian Waite, 3D Animation
+Développement complétementaire :
+Brian Waite, Animation 3D
 >TIME:3.0
 ##
-Special Thanks:
+Remerciements :
 >TIME:3.0
 >BIG
 ##
-Monolith Productions,
-for the everything that went into the original game.
-Our family and friends, 
-whose support made this possible.
+Monolith Productions, pour tout ce qui a été fait dans le jeu original.
+Nos familles et amis, sans qui rien n'aurait été possible. 
 >TIME:5.0
 ##
-Voice Actors:
+Voix US :
 >TIME:3.0
 >BIG
 ##
 Aliens versus Predator 2
 -----
-John Armstrong - Duke, Blackwell, Dimitri and Various
-Jock Blaney - McCain and Various
-Andromeda Dunker - Dunya and Various
-Kit Harris - Various
-Turner Heidi - Various
-Todd Licea - Harrison and Various
-Gary Schwartz - Eisenberg and Various
-David Scully - Jones, Ivan and Various
-Jeff Steitzer - Rykov and Various
-Jen Taylor - Tomiko and Various
+John Armstrong - Duke, Blackwell, Dimitri et divers 
+Jock Blaney - McCain et divers
+Andromeda Dunker - Dunya et divers
+Kit Harris - Divers
+Turner Heidi - Divers
+Todd Licea - Harrison et divers
+Gary Schwartz - Eisenberg et divers
+David Scully - Jones, Ivan et divers
+Jeff Steitzer - Rykov et divers
+Jen Taylor - Tomiko et divers
 >TIME:6.0
 ##
 Aliens versus Predator 2: Primal Hunt
 -----
-Candace Evans - Dunya and Various
-Sean Hennigan - Various
-Gary Shwartz - Eisenberg and Various
-Jeff Steitzer - Rykov and Various
+Candace Evans - Dunya et divers 
+Sean Hennigan - Divers
+Gary Shwartz - Eisenberg et divers
+Jeff Steitzer - Rykov et divers
 >TIME:3.0
 ##
-Sierra / Vivendi:
+Sierra / Vivendi :
 >TIME:3.0
 >BIG
 ##
-Marketing & PR:
+Marketing & RP :
 Koren Buckner
 Sarita Churchill
 Simon Etchells
@@ -146,17 +141,16 @@ Laurel Moen
 Rozita Tolouey
 >TIME:5.0
 ##
-Product Certification:
+Certification produit :
 Richard Benavides
 Ben Chan
-Trent Cline
 Randy Linch
 Chris Rooker
 Cyra Talton
 Brandon Valdez 
 >TIME:5.0
 ##
-Creative Services:
+Services créatifs :
 Kathy Carter
 Jessica Drossin
 Mary Moffitt
@@ -164,28 +158,28 @@ Kyle Craig
 Blue Spark Studios
 >TIME:5.0
 
-Uses Miles Sound System
-Copyright (c) 1991-2001 by RAD Game Tools, Inc.
-MPEG Layer-3 playback supplied with the Miles Sound System
-from RAD Game Tools, Inc. MPEG-3 audio compression
-technology licensed by Fraunhofer IIS and THOMPSON Multimedia.
-Sampled Instruments by Sonic Implants: www.sonicimplants.com
-GameSpy Arcade is (c) 1994-2001 GameSpy Industries, Ltd. The GameSpy logo
-and "GameSpy" are the trademarks of GameSpy Industries, Ltd.
+Utilise Miles Sound System
+Copyright (c) 1991-2001 RAD Game Tools, Inc.
+Lecture MPEG Layer-3 grâce au Miles Sound System
+de RAD Game Tools, Inc. MPEG-3 audio compression
+sous licence de Fraunhofer IIS et THOMPSON Multimedia.
+Instruments échantillonnés par Sonic Implants : www.sonicimplants.com
+GameSpy Arcade (c) 1994-2001 GameSpy Industries, Ltd. Le logo GameSpy et 
+"GameSpy" sont des marques déposées de GameSpy Industries, Ltd.
 
 >TIME:10.0
 ##
-(c) 2001-2002 Twentieth Century Fox Film Corporation.  
-All Rights Reserved.
-LithTech (TM) Game Engine � 1998-1999 Monolith Productions, Inc. 
-All rights reserved. 
-Fox, Fox Interactive, Aliens vs. Predator 2 and 
-their associated logos are registered trademarks or 
-trademarks of Twentieth Century Fox Film Corporation. 
-LithTech is a trademark of Lithtech, Inc. 
-Windows is a registered trademark or trademark of Microsoft 
-Corporation in the United States and/or other countries. 
-The ratings icon is a trademark of the Interactive 
+(c) 2001-2002 Twentieth Century Fox Film Corporation. Tous droits réservés.
+LithTech (TM) Game Engine (c) 1998-1999 Monolith Productions, Inc. 
+Tous droits réservés. 
+Fox, Fox Interactive, Aliens vs. Predator 2 et 
+les logos associés sont des marques déposées de 
+Twentieth Century Fox Film Corporation. 
+LithTech est une marque déposée de Lithtech, Inc. 
+Windows est une marque déposée de Microsoft 
+Corporation aux USA et/ou d'autres pays. 
+L'icône de tranche d'âge conseillée est une 
+marque déposée de la Interactive 
 Digital Software Association.
 >TIME:10.0
 ##
